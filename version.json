@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "changelog": "• Strict quality & size rules (3 per tier) with Tamil audio priority\n• Fixed content mismatch for movies, spin-offs, and unreleased episodes\n• Added file name preview in Select Quality sheet\n• Auto-select Tamil audio on first playback in offline player\n• Watch Together: Share Room Code button, synced swipe-seek, and host-lock fixes\n• Updated Top 10 to current India OTT trending + UI polish across Home, Search & Downloads",
-  "apkUrl": "https://github.com/idrisehan/Fable-Updates/releases/download/v1.0.3/app-release.apk"
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  changelog: "• Complete monochrome OLED UI redesign with minimalist bottom navigation • New Search screen with persistent Recent Searches and redesigned Genre cards • Genre pages now load up to 100 recent titles with swipeable All / Movies / Series tabs • Dedicated Episodes screen for downloaded series + swipe-to-delete for series and episodes • Tapping download notifications now opens directly to Downloading or Downloaded • Fixed full-screen playback when resuming from Continue Watching • Fixed background resume freezes and stuck loading screens, plus added a Retry button on Details",
+  "apkUrl": "https://github.com/idrisehan/Fable-Updates/releases/download/v1.0.4/app-release.apk"
 }
